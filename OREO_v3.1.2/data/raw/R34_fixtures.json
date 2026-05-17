@@ -1,0 +1,654 @@
+{
+  "season": "2526",
+  "round": 34,
+  "window": "W6",
+  "mode": "pre",
+  "fetched_at": "2026-05-17T18:04:25",
+  "pts_3rd": 59,
+  "pts_16th": 36,
+  "team_stats": {
+    "Schalke 04": {
+      "season_pts": 67,
+      "window_score": 30,
+      "form3": 6,
+      "form5": 12,
+      "recent_results": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
+        "W",
+        "D",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    "Hertha": {
+      "season_pts": 51,
+      "window_score": 23,
+      "form3": 3,
+      "form5": 4,
+      "recent_results": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "L",
+        "W",
+        "W",
+        "D",
+        "W",
+        "W"
+      ]
+    },
+    "Darmstadt": {
+      "season_pts": 52,
+      "window_score": 19,
+      "form3": 2,
+      "form5": 2,
+      "recent_results": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "L",
+        "L",
+        "D",
+        "D",
+        "W",
+        "L"
+      ]
+    },
+    "Bochum": {
+      "season_pts": 41,
+      "window_score": 20,
+      "form3": 5,
+      "form5": 8,
+      "recent_results": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "W",
+        "L",
+        "L",
+        "D",
+        "W",
+        "L"
+      ]
+    },
+    "Elversberg": {
+      "season_pts": 59,
+      "window_score": 25,
+      "form3": 4,
+      "form5": 7,
+      "recent_results": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L",
+        "D",
+        "W",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    "Nurnberg": {
+      "season_pts": 45,
+      "window_score": 23,
+      "form3": 7,
+      "form5": 8,
+      "recent_results": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "L",
+        "D",
+        "W",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    "Karlsruhe": {
+      "season_pts": 44,
+      "window_score": 22,
+      "form3": 4,
+      "form5": 7,
+      "recent_results": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "W",
+        "L",
+        "W",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    "Preussen Munster": {
+      "season_pts": 30,
+      "window_score": 10,
+      "form3": 2,
+      "form5": 3,
+      "recent_results": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "D",
+        "D",
+        "L",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    "Paderborn": {
+      "season_pts": 59,
+      "window_score": 26,
+      "form3": 1,
+      "form5": 5,
+      "recent_results": [
+        "D",
+        "L",
+        "L",
+        "D",
+        "W",
+        "W",
+        "W",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    "Holstein Kiel": {
+      "season_pts": 41,
+      "window_score": 21,
+      "form3": 6,
+      "form5": 12,
+      "recent_results": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W",
+        "D",
+        "W",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    "Bielefeld": {
+      "season_pts": 36,
+      "window_score": 17,
+      "form3": 4,
+      "form5": 5,
+      "recent_results": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "L",
+        "W",
+        "L",
+        "D",
+        "L",
+        "L"
+      ]
+    },
+    "Fortuna Dusseldorf": {
+      "season_pts": 37,
+      "window_score": 20,
+      "form3": 6,
+      "form5": 6,
+      "recent_results": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L",
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    "Greuther Furth": {
+      "season_pts": 34,
+      "window_score": 19,
+      "form3": 1,
+      "form5": 5,
+      "recent_results": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "D",
+        "L",
+        "L",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    "Dresden": {
+      "season_pts": 38,
+      "window_score": 25,
+      "form3": 3,
+      "form5": 9,
+      "recent_results": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "L",
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    "Hannover": {
+      "season_pts": 59,
+      "window_score": 30,
+      "form3": 5,
+      "form5": 9,
+      "recent_results": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "W",
+        "D",
+        "W",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    "Kaiserslautern": {
+      "season_pts": 49,
+      "window_score": 22,
+      "form3": 3,
+      "form5": 6,
+      "recent_results": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W",
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    "Magdeburg": {
+      "season_pts": 39,
+      "window_score": 22,
+      "form3": 6,
+      "form5": 9,
+      "recent_results": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L",
+        "W",
+        "W",
+        "D",
+        "L",
+        "L"
+      ]
+    },
+    "Braunschweig": {
+      "season_pts": 37,
+      "window_score": 17,
+      "form3": 6,
+      "form5": 7,
+      "recent_results": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "L",
+        "D",
+        "L",
+        "W",
+        "D",
+        "L"
+      ]
+    }
+  },
+  "matches": [
+    {
+      "HomeTeam": "Bielefeld",
+      "AwayTeam": "Hertha",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 36,
+      "A_pts": 51,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 17,
+      "A_window_score": 23,
+      "H_form": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "A_form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "H_form3_pre": 4,
+      "A_form3_pre": 3,
+      "RoundNum": 34,
+      "AvgH": 1.85,
+      "AvgD": 3.78,
+      "AvgA": 3.9,
+      "AvgO": 1.54,
+      "AvgU": 2.49,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Darmstadt",
+      "AwayTeam": "Paderborn",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 52,
+      "A_pts": 59,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 19,
+      "A_window_score": 26,
+      "H_form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "A_form": [
+        "D",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "H_form3_pre": 2,
+      "A_form3_pre": 1,
+      "RoundNum": 34,
+      "AvgH": 3.44,
+      "AvgD": 4.12,
+      "AvgA": 1.96,
+      "AvgO": 1.39,
+      "AvgU": 3.01,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Dresden",
+      "AwayTeam": "Holstein Kiel",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 38,
+      "A_pts": 41,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 25,
+      "A_window_score": 21,
+      "H_form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "A_form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "H_form3_pre": 3,
+      "A_form3_pre": 6,
+      "RoundNum": 34,
+      "AvgH": 1.7,
+      "AvgD": 4.03,
+      "AvgA": 4.8,
+      "AvgO": 1.55,
+      "AvgU": 2.5,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Elversberg",
+      "AwayTeam": "Preussen Munster",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 59,
+      "A_pts": 30,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 25,
+      "A_window_score": 10,
+      "H_form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "A_form": [
+        "D",
+        "D",
+        "L",
+        "L",
+        "D"
+      ],
+      "H_form3_pre": 4,
+      "A_form3_pre": 2,
+      "RoundNum": 34,
+      "AvgH": 1.19,
+      "AvgD": 7.5,
+      "AvgA": 12.98,
+      "AvgO": 1.38,
+      "AvgU": 3.03,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Greuther Furth",
+      "AwayTeam": "Fortuna Dusseldorf",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 34,
+      "A_pts": 37,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 19,
+      "A_window_score": 20,
+      "H_form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "A_form": [
+        "W",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "H_form3_pre": 1,
+      "A_form3_pre": 6,
+      "RoundNum": 34,
+      "AvgH": 2.23,
+      "AvgD": 3.79,
+      "AvgA": 3.01,
+      "AvgO": 1.56,
+      "AvgU": 2.47,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Hannover",
+      "AwayTeam": "Nurnberg",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 59,
+      "A_pts": 45,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 30,
+      "A_window_score": 23,
+      "H_form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "W"
+      ],
+      "A_form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "H_form3_pre": 5,
+      "A_form3_pre": 7,
+      "RoundNum": 34,
+      "AvgH": 1.48,
+      "AvgD": 5.04,
+      "AvgA": 5.75,
+      "AvgO": 1.49,
+      "AvgU": 2.64,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Karlsruhe",
+      "AwayTeam": "Bochum",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 44,
+      "A_pts": 41,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 22,
+      "A_window_score": 20,
+      "H_form": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "A_form": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "H_form3_pre": 4,
+      "A_form3_pre": 5,
+      "RoundNum": 34,
+      "AvgH": 2.66,
+      "AvgD": 3.92,
+      "AvgA": 2.43,
+      "AvgO": 1.41,
+      "AvgU": 2.91,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Magdeburg",
+      "AwayTeam": "Kaiserslautern",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 39,
+      "A_pts": 49,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 22,
+      "A_window_score": 22,
+      "H_form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "A_form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "W"
+      ],
+      "H_form3_pre": 6,
+      "A_form3_pre": 3,
+      "RoundNum": 34,
+      "AvgH": 1.68,
+      "AvgD": 4.56,
+      "AvgA": 4.33,
+      "AvgO": 1.395,
+      "AvgU": 3.0,
+      "AHh": null,
+      "AHCh": null
+    },
+    {
+      "HomeTeam": "Schalke 04",
+      "AwayTeam": "Braunschweig",
+      "KickoffDT": "2026-05-17 19:30",
+      "H_pts": 67,
+      "A_pts": 37,
+      "pts_3rd": 59,
+      "pts_16th": 36,
+      "H_window_score": 30,
+      "A_window_score": 17,
+      "H_form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W"
+      ],
+      "A_form": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "L"
+      ],
+      "H_form3_pre": 6,
+      "A_form3_pre": 6,
+      "RoundNum": 34,
+      "AvgH": 1.87,
+      "AvgD": 4.02,
+      "AvgA": 3.84,
+      "AvgO": 1.63,
+      "AvgU": 2.3,
+      "AHh": null,
+      "AHCh": null
+    }
+  ],
+  "_source": "data\\user_downloads\\R34.csv",
+  "_note": "Generated by csv_processor.py v3.1.1"
+}
